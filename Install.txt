@@ -1,0 +1,117 @@
+============================================================
+                  R3D AC1D INSTALLER
+============================================================
+Application: V1.35
+Loader:      1.24.18
+Title ID:    RDLR02027
+Creator:     Aztec Modding
+
+REQUIREMENTS
+------------
+- A jailbroken PS4 running a compatible version of GoldHEN.
+- GoldHEN plugin loading enabled.
+- The correct game and game update for the mod you select.
+
+INSTALLATION
+------------
+1. Close any running games.
+2. Load GoldHEN and enable its plugin loader.
+3. Copy the R3D AC1D Installer PKG to a compatible USB drive.
+4. Install the PKG using the PS4 Package Installer.
+5. Open R3D AC1D INSTALLER from the PS4 home screen.
+6. In Add-ons, highlight the correct game version and press X
+   to select it. You may select one version of each game.
+7. Highlight INSTALL SELECTED and press X, then X to confirm.
+8. Wait for the installation to finish. Check the debug panel
+   for any errors. Do not close the app or power off mid-install.
+9. Exit with Triangle and launch the corresponding game.
+   Use the installed mods in offline play.
+
+SUPPORTED ADD-ONS
+-----------------
+Black Ops I (CUSA57547)
+  Game updates: 1.08 and 1.09
+  Mod version: V0.8.3 Beta (Multiplayer / Zombies)
+
+Black Ops II (CUSA57548)
+  Game updates: 1.10 and 1.11
+  Multiplayer: V3.56B
+  Zombies:     V0.82
+
+Always select the exact game update. Do not mix versions.
+
+ENABLE / DISABLE AN INSTALLED MOD
+---------------------------------
+Highlight the installed add-on and press D-pad Right.
+Press X to confirm or Circle to cancel.
+Close and relaunch the game to apply the change.
+Your PRX and saved menu settings are not deleted.
+
+CUSTOM PLUGINS
+--------------
+1. Place compatible, trusted .prx or .sprx files directly in:
+   /data/GoldHEN/plugins/
+2. Place companion folders under /data/ as required by the
+   plugin author. The installer does not move those folders.
+3. Use L1/R1 to open Plugins. Press OPTIONS to rescan.
+4. Select an existing plugin assignment with X and confirm.
+   Existing game assignments are preserved. Avoid registering
+   game-specific plugins globally in the [default] section.
+5. Relaunch the target game to apply changes.
+
+CHEATS / PATCHES
+----------------
+Cheats: Browse existing GoldHEN JSON, SHN and MC4 files.
+        Activate cheats using GoldHEN's in-game menu.
+Patches: Temporarily disabled; the grey tab is skipped.
+
+CONTROLS
+--------
+L1 / R1       Previous / next menu tab
+D-pad Up/Down Navigate menu options or completed debug log
+D-pad Right   Enable / disable installed bundled mod
+X             Select / confirm
+Circle        Back / cancel
+OPTIONS       Refresh current list (where available)
+L2 / R2       Previous / next music track
+Square        Mute / unmute music
+Triangle      Exit (unavailable during installation or scan)
+
+FILES AND SETTINGS
+------------------
+Plugins:      /data/GoldHEN/plugins/
+Plugin config:/data/GoldHEN/plugins.ini
+BO1 settings: /data/R3DAC1D/BO1/
+BO2 settings: /data/R3DAC1D/BO2/
+
+One-time configuration backup:
+/data/R3DAC1D/Plugins_BKP/plugins.ini
+
+An existing plugins.ini is backed up before its first change
+if a backup does not already exist. The backup is not
+refreshed or overwritten. No extra permanent PRX backups.
+Existing mod settings and unrelated plugins are preserved.
+
+TROUBLESHOOTING
+---------------
+- Mod not loading: verify GoldHEN plugin loading is enabled,
+  the correct game update was selected, and the mod is enabled.
+- Installation error: check the in-app debug panel.
+- Incorrect game version: disable the wrong add-on and install
+  the version that matches your game.
+- Close and relaunch the game after any configuration change.
+- Only install plugins from sources you trust. Compatibility
+  with arbitrary plugins and firmware is not guaranteed.
+
+CREATOR & SUPPORT
+-----------------
+GitHub:  https://github.com/aztecyt2022
+YouTube: https://www.youtube.com/@AztecModding2026
+Project: https://github.com/aztecyt2022/R3D_AC1D_MODTOOL
+
+These links are also available from the Support tab.
+The project repository may require access until made public.
+
+============================================================
+               R3D AC1D - AZTEC MODDING
+============================================================
